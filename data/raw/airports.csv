@@ -1,0 +1,29 @@
+iata,airport_name,city_region,passengers_2025,passengers_2024,passengers_2023,local_transit_status,local_transit_verified,existing_dedicated_bus,bus_details,ten_t_longdistance_required,notes
+FRA,Frankfurt,Frankfurt Rhine-Main,63186114,61499642,59355389,direct_fast,yes,no,,yes,Over 12M threshold but already has S-Bahn AND long-distance rail (loop station)
+MUC,Munich,Munich Metropolitan,43394442,41547174,37037070,direct_fast,yes,no,,yes,Over 12M threshold; S-Bahn only no long-distance rail yet; Erdinger Ringschluss project pending; real TEN-T gap but rail not bus problem
+BER,Berlin Brandenburg,Berlin/Brandenburg,26050880,25458056,23071865,direct_fast,yes,no,,no,Under 12M for this rule but has FEX/RE direct rail already
+DUS,Dusseldorf,Dusseldorf/Rhine-Ruhr,21031429,20031461,19118928,direct_fast,yes,no,,no,S11 S-Bahn 12 min
+HAM,Hamburg,Hamburg Metropolitan,14770812,14828371,13559912,direct_fast,yes,no,,yes,Over 12M threshold; S-Bahn only no long-distance rail; plans described as not concrete yet; real TEN-T gap but rail not bus problem
+CGN,Cologne/Bonn,Cologne/Bonn,10060452,9997183,9763127,direct_fast,yes,no,,no,Rail to Cologne direct; Bonn needs transfer at Siegburg
+STR,Stuttgart,Stuttgart,9585033,9141858,8438084,direct_fast,yes,no,,borderline,Below 12M currently but named in TEN-T debate from higher pre-2020 traffic; Filderbahnhof ICE station project underway for 2027
+HAJ,Hanover,Hanover,5344722,5216530,4599823,direct_fast,yes,no,,no,S5 S-Bahn 20 min
+NUE,Nuremberg,Nuremberg,4508700,4017054,3923254,direct_fast,yes,no,,no,U2 metro verified 12-15 min direct every 10 min - functionally equivalent to S-Bahn reclassified from direct_metro
+FMM,Memmingen,Munich/Allgau,3698900,3245826,2824711,none,yes,yes,Allgaeu Airport Express bus to Munich ~90 min,no,PROVEN no-rail bus-dependent precedent fast passenger growth
+DTM,Dortmund,Dortmund,3242429,3132870,2934316,none,yes,yes_limited,Airport Express bus hourly EUR9 to Dortmund Hbf; also shuttle to Holzwickede station,no,Fast growth existing bus only hourly - strong candidate
+FKB,Karlsruhe/Baden-Baden,Karlsruhe/Baden-Baden,2257542,1800355,1733051,none,yes,yes,Shuttle bus to Karlsruhe and Baden-Baden stations,no,PROVEN no-rail bus-dependent precedent
+NRN,Weeze,Dusseldorf/Cologne,2245473,1970431,1595785,none,yes,yes,Airport Weeze Shuttle bus to Dusseldorf Hbf ~70min and Cologne,no,PROVEN no-rail bus-dependent precedent
+HHN,Hahn,Frankfurt,2196229,1818003,1673219,none,yes,yes,Bohr Omnibus shuttle to Frankfurt ~1h45,no,PROVEN no-rail bus-dependent precedent original Dublin-style model
+LEJ,Leipzig/Halle,Leipzig/Halle,2119170,2195880,2101425,direct_fast,yes,no,,no,S-Bahn 9-16 min every 30 min
+BRE,Bremen,Bremen,1992727,1885848,1814892,tram_only,yes,no,,no,Tram line 6 to Hbf 15 min every 10 min not heavy rail but reasonable - candidate
+FMO,Munster/Osnabrueck,Munster/Osnabrueck,1254072,1283691,991031,none,yes,yes_limited,S50 bus to Munster Hbf hourly ~35min EUR 7.30-8.50; Osnabrueck connection via Ladbergen likely still active (2026 RVM disruption notices reference this route) but current exact timetable unconfirmed,no,Verified Dec 2026: no rail at airport; existing hourly-ish bus comparable to Dortmund pre-upgrade - upgrade candidate not blank-slate gap
+DRS,Dresden,Dresden,886578,881391,929928,direct_fast,yes,no,,no,S2 S-Bahn 20 min every 30 min
+PAD,Paderborn,Paderborn/Lippstadt,711400,815976,723581,none,yes,yes_limited,S60 express bus to Paderborn Hbf 22min EUR 7.80 departs from terminal; also bus 460; DB Regio/ioki on-demand regional shuttle exists but serves wider region not city-center specifically,no,Verified Dec 2026: no rail at airport; existing bus comparable to Dortmund pre-upgrade - upgrade candidate not blank-slate gap
+ERF,Erfurt/Weimar,Erfurt,314108,167691,136929,unclear,no,unknown,,no,Smaller regional airport local transit not independently verified
+SCN,Saarbruecken,Saarbruecken,307731,339141,310734,unclear,no,unknown,,no,Smaller regional airport local transit not independently verified
+FDH,Friedrichshafen,Friedrichshafen,250884,227242,314953,unclear,no,unknown,,no,Smaller regional airport local transit not independently verified
+GWT,Sylt,Sylt,123675,121383,125745,unclear,no,unknown,,no,Very low volume niche island airport
+LBC,Lubeck,Lubeck,113359,70926,82550,unclear,no,unknown,,no,Very low volume
+BWE,Braunschweig Wolfsburg,Braunschweig/Wolfsburg,49055,63776,63361,unclear,no,unknown,,no,Very low volume
+RLG,Rostock,Rostock,37373,50282,53685,unclear,no,unknown,,no,Very low volume
+KSF,Kassel,Kassel,29615,82890,107615,unclear,no,unknown,,no,Very low volume declining
+MGL,Monchengladbach,Monchengladbach,28887,29507,28582,unclear,no,unknown,,no,Very low volume

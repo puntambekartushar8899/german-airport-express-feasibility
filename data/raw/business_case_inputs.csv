@@ -1,0 +1,36 @@
+category,item,value,unit,confidence,source
+dortmund,existing_fare,10.00,EUR,verified,official DTM AirportExpress timetable PDF
+dortmund,existing_frequency,60,minutes,verified,official DTM AirportExpress timetable PDF
+dortmund,travel_time,22,minutes,verified,official DTM AirportExpress timetable PDF
+dortmund,distance,13,km,unverified,third-party estimate (dortmundairport.net)
+dortmund,holzwickede_shuttle_fare,3.00,EUR,unverified,third-party (dortmundairport.net)
+dortmund,holzwickede_shuttle_frequency,17,minutes,unverified,third-party (dortmundairport.net)
+bremen,tram_fare,3.20,EUR,unverified_conflicting,range EUR 2.80-3.50 across sources
+bremen,tram_travel_time,16,minutes,unverified_conflicting,range 11-20 min across sources
+bremen,tram_frequency_weekday,8,minutes,verified,BSAG via airmundo (weekday 6-10 min range)
+bremen,dedicated_airport_bus_exists,0,boolean,verified,confirmed none exists (Night Bus 60 is late-hours only)
+precedent_hahn,fare_low,18,EUR,verified,european-traveler.com
+precedent_hahn,fare_high,25,EUR,verified,european-traveler.com
+precedent_hahn,travel_time,130,minutes,verified,european-traveler.com
+precedent_memmingen,fare_online,12,EUR,verified,european-traveler.com
+precedent_memmingen,fare_cash,17,EUR,verified,european-traveler.com
+precedent_memmingen,travel_time,75,minutes,verified,european-traveler.com
+precedent_weeze,fare_from,24,EUR,verified,flibco.com
+precedent_weeze,travel_time,80,minutes,verified,flibco.com
+precedent_weeze,frequency_daily,4,departures_per_day,verified,flibco.com
+dublin_express,fare_single,10.00,EUR,verified,dodublin.ie official
+dublin_express,frequency,30,minutes,verified,dodublin.ie official
+dublin_express,travel_time_max,45,minutes,verified,dodublin.ie official
+coach_cost,cost_per_km_52seat_300km,7.00,EUR_per_km,verified,we-bus.com German charter benchmark
+coach_cost,day_rate_52seat_8h_200km,1450,EUR,verified,we-bus.com German charter benchmark
+coach_cost,day_rate_30seat_500km,950,EUR,verified,agtlogistik.de German charter benchmark
+bremen,distance,4.6,km,verified,aeroTELEGRAPH (Hbf-airport route distance; averages drive/walk/cycle)
+bremen,tram_travel_time_official,11,minutes,verified,official bremen.eu tourism page ("about eleven minutes")
+fmo,existing_fare,8.00,EUR,unverified_conflicting,range EUR 7.30-8.50 across sources (S50 to Munster Hbf)
+fmo,existing_frequency,60,minutes,verified,S50 Schnellbus hourly
+fmo,travel_time,35,minutes,verified,S50 Schnellbus to Munster Hbf
+fmo,distance,25,km,verified,Wikipedia (Munster Osnabrueck Airport)
+pad,existing_fare,7.80,EUR,verified,S60 express bus
+pad,existing_frequency,60,minutes,assumed,no public frequency stated - default assumption matching comparable regional airport bus services
+pad,travel_time,22,minutes,verified,S60 express bus to Paderborn Hbf
+pad,distance,18,km,verified,Wikipedia (Paderborn Lippstadt Airport)
